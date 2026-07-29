@@ -5,7 +5,7 @@ Resume 👉 ✉️ **https://drive.google.com/file/d/1BF0PH3azLWzAUwmUKsnlc2Em0m
 
 Email Me 👉 ✉️ **mallankur018@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on**:**HR Analysis Project end to end using Microsoft Fibre**
+- 🔭 **I’m currently working on**:**HR Analysis Project end to end using Microsoft Fibre** 
 - 🌱 **I’m currently learning**:**Cloud/Microsoft Fibre**
 - 👯 **I’m looking to collaborate on**:**Analysis Project**
 - 💬 **Ask me about:** Collaboration, Tech Support
